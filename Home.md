@@ -1,5 +1,8 @@
 # What we want to add?
 
+February 29th:
+Today was our first meeting. We met our partners and assigned tasks in the sprint planning meeting.
+
 - Translate Zack's game to JavaScript. -- Zack
 - Add sound. -- Surya
 - Add collision detection. -- Zack
