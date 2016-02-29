@@ -5,6 +5,9 @@
 - Add collision detection. -- Zack
 - Add grid lines through draw function -- Zack
 - Choose theme. -- Michael / Surya
+    Possible Themes:
+        - Pacman
+        - Bad ACtor
 - Menu screen. -- Surya
 - Endgame screen -- Zack
 - Add images when theme is chosen -- Surya
