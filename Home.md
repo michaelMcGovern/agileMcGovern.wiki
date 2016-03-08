@@ -3,14 +3,14 @@
 February 29th:
 Today was our first meeting. We met our partners and assigned tasks in the sprint planning meeting.
 
-- Translate Zack's game to JavaScript. -- Zack
+- Recreate Zack's game in JavaScript. -- Zack
 - Add sound. -- Surya
 - Add collision detection. -- Zack
 - Add grid lines through draw function -- Zack
 - Choose theme. -- Michael / Surya
     Possible Themes:
         - Pacman
-        - Bad ACtor
+        - Bad Actor
 - Menu screen. -- Surya
 - Endgame screen -- Zack
 - Add images when theme is chosen -- Surya
@@ -19,3 +19,12 @@ Today was our first meeting. We met our partners and assigned tasks in the sprin
 If there's time:
 
 - Multiplayer.
+
+March 8th:
+Second meeting today. Good progress being made.
+
+- Progress made in recreating game. -- Zack
+- Added website, themes still need to be added to website. -- Michael
+- Added new Kirby theme. -- Surya
+- Added new South Park theme. -- Michael
+- Added new baseball theme. -- Zack
