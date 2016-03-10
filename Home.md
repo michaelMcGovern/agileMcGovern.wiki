@@ -9,8 +9,10 @@ Today was our first meeting. We met our partners and assigned tasks in the sprin
 - Add grid lines through draw function -- Zack
 - Choose theme. -- Michael / Surya
     Possible Themes:
-        - Pacman
+        - Kirby
         - Bad Actor
+        - Star Wars
+        - Mario
 - Menu screen. -- Surya
 - Endgame screen -- Zack
 - Add images when theme is chosen -- Surya
