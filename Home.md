@@ -30,5 +30,13 @@ Second meeting today. Good progress being made.
 - Added website, themes still need to be added to website. -- Michael
 - Added new Kirby theme. -- Surya
 - Added new South Park theme. -- Michael
+
+March 10th
+
+THIRD MEETING!!!
 - Added new baseball theme. -- Zack
 - Added new Star Wars theme -- Surya
+- Working on Mario Theme -- WIP, Surya
+- Added Background -- Zack
+- got rectangular images -- Zack
+- Substitute Scrum Master
