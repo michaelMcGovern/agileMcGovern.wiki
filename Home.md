@@ -9,10 +9,11 @@ Today was our first meeting. We met our partners and assigned tasks in the sprin
 - Add grid lines through draw function -- Zack
 - Choose theme. -- Michael / Surya
     Possible Themes:
-        - Kirby
+        - Kirby DONE
         - Bad Actor
-        - Star Wars
+        - Star Wars DONE
         - Mario
+        - Jays DONE
 - Menu screen. -- Surya
 - Endgame screen -- Zack
 - Add images when theme is chosen -- Surya
@@ -30,3 +31,4 @@ Second meeting today. Good progress being made.
 - Added new Kirby theme. -- Surya
 - Added new South Park theme. -- Michael
 - Added new baseball theme. -- Zack
+- Added new Star Wars theme -- Surya
